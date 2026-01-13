@@ -22,5 +22,3 @@ Central hub for every setting the mod exposes. Use this page as the starting poi
 2. Open the relevant `.cfg` in any text editor; each entry already includes inline comments describing defaults.
 3. Save your changes and run `/reload`, or restart the server if you modified other datapacks simultaneously.
 4. Test the behavior in-game (mine a spawner, kill a mob, or open the Spawner Control menu) to confirm the change stuck. Gameplay systems read from `EasySpawnerControlConfig.Values`, so the new values apply immediately after reload.
-
-If you maintain public documentation (GitHub wiki, Modrinth, CurseForge), copy snippets directly from these guides to keep every channel consistent.
